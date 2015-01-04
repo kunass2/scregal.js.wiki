@@ -1,0 +1,1 @@
+![](http://scregal/blue-world.pl/assets/img/scregal-logo-square.png)
