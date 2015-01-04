@@ -5,3 +5,6 @@
 * avoid black screen while you click **next** or **prev** before animation end.
 * add option: autoinit: true/false.
 
+
+###Future releases
+* add some templates, manage them in options.
