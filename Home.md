@@ -1,4 +1,4 @@
-![](www.scregal.blue-world.pl/assets/img/scregal-logo.png)
+![](http://www.scregal.blue-world.pl/assets/img/scregal-logo.png)
 ###Coming release (1.1)
 * register object with class namespaces in window.scregal.namespaces.
 * parse options for init within HTML.
