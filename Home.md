@@ -5,9 +5,9 @@
 * avoid black screen while you click **next** or **prev** before animation end.
 * add option: autoinit: true/false.
 
-## coming release (1.2)
+###coming release (1.2)
 
 * fix bug causing animation of changing size of containers doesn't work on iPad.
 
-### Future releases
+###Future releases
 * add some templates, manage them in options.
