@@ -10,6 +10,7 @@
 * fix bug: changing size of containers' animation doesn't work on iPad.
 * default option elems: will be "> a" inside received container. It means that elems selector which starts with ">" will be called on instance gallery otherwise it will be called globally.
 * check if gallery has assigned Scregal instance to prevent override instance for the same gallery.
+* fix bug: (private properties)
 
 
 ###Future releases
