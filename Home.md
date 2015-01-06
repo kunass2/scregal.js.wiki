@@ -7,7 +7,7 @@
 
 ###coming release (1.2)
 
-* fix bug causing animation of changing size of containers doesn't work on iPad.
+* fix bug: changing size of containers' animation doesn't work on iPad.
 
 ###Future releases
 * add some templates, manage them in options.
