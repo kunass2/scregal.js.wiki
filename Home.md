@@ -5,7 +5,7 @@
 * avoid black screen while you click **next** or **prev** before animation end.
 * add option: autoinit: true/false.
 
-###coming release (1.2)
+###v1.2
 
 * fix bug: animation doesn't work on iPad
 * elems: option which starts with ">" will be called on instance gallery, otherwise it will be called on <body> element.
