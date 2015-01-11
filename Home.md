@@ -8,7 +8,7 @@
 ###v1.2
 
 * fix bug: animation doesn't work on iPad
-* elems: option which starts with ">" will be called on instance gallery, otherwise it will be called on <body> element.
+* elems: option which starts with ">" will be called on instance gallery, otherwise it will be called on &lt;body&gt; element.
 * prevent from create instance twice on the same gallery box.
 * fix some other bugs.
 
