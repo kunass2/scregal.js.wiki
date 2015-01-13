@@ -13,5 +13,12 @@
 * fix some other bugs.
 
 
+###v1.3
+* change option **isNavigationKeyboard:** to **manageNavigationUsingKeyboard:**
+* add template option with first simple template: footer. Manage templates inside options.
+
+
 ###Future releases
-* add some templates, manage them in options.
+* more templates
+* your issues
+* your ideas
